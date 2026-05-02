@@ -1,4 +1,4 @@
-# BallotLane: Election Guidance Assistant 🗳️
+# BallotLane: Election Guidance Assistant 🗳️ [Made via Antigravity]
 
 <p align="center">
   <img src="public/antigravity.png" alt="Built with Antigravity" width="250"/>
