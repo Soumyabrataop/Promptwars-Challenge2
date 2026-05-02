@@ -180,6 +180,11 @@ const server = http.createServer(async (req, res) => {
   sendJson(res, 405, { error: 'Method not allowed' });
 });
 
-server.listen(PORT, () => {
-  console.log(`Election guidance assistant running at http://localhost:${PORT}`);
-});
+// For Vercel deployment, export the server as a handler
+if (require.main === module) {
+  server.listen(PORT, () => {
+    console.log(`Election guidance assistant running at http://localhost:${PORT}`);
+  });
+} else {
+  module.exports = server;
+}
